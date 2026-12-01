@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "41990897": {
-      "title": "Lower pre-treatment TMS-evoked cortical reactivity and alpha-band oscillatory dynamics predict efficacy of primary motor cortex neuromodulation for chronic pain.",
-      "reported_at": "2026-06-03T23:30:36.361081"
-    },
-    "40992892": {
-      "title": "EEG and Computational Aspects of How Ageing Affects Sleep Slow Waves.",
-      "reported_at": "2026-06-03T23:30:36.361081"
-    },
-    "42014202": {
-      "title": "Timbre Encoding in the Inferior Colliculus.",
-      "reported_at": "2026-06-03T23:30:36.361081"
-    },
-    "42019892": {
-      "title": "Frequency-specific prefrontal inter-brain synchrony and reinforcement learning signatures differentiate cooperative and competitive risky decision-making: An fNIRS hyperscanning study.",
-      "reported_at": "2026-06-03T23:30:36.361081"
-    },
-    "42209265": {
-      "title": "The human cerebellum encodes temporally sensitive reinforcement learning signals.",
-      "reported_at": "2026-06-03T23:30:36.361081"
-    },
     "41714438": {
       "title": "Pharmacogenomics of antiepileptic drug mood stabilizer treatment response in bipolar disorder: A MoStGen Consortium study.",
       "reported_at": "2026-06-04T23:06:24.176877"
@@ -1403,6 +1383,10 @@
     "42896893": {
       "title": "A Pathogenic AMPAR Mutation Disrupts Hippocampal Synapse Maturation and Homeostasis.",
       "reported_at": "2026-11-30T03:04:56.608059"
+    },
+    "43076866": {
+      "title": "Expanding the Reach of Cognitive Behavioural Therapy for Insomnia: National Dissemination of Sleep Education to Provisional Psychologists.",
+      "reported_at": "2026-12-01T10:20:11.091394"
     }
   }
 }

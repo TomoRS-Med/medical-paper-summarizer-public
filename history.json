@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "41714438": {
-      "title": "Pharmacogenomics of antiepileptic drug mood stabilizer treatment response in bipolar disorder: A MoStGen Consortium study.",
-      "reported_at": "2026-06-04T23:06:24.176877"
-    },
-    "41922981": {
-      "title": "Regional Blood Flow Signatures of Opioidergic Modulation of Ketamine in Major Depressive Disorder: A Randomized Crossover Study.",
-      "reported_at": "2026-06-04T23:06:24.176877"
-    },
-    "41811299": {
-      "title": "Clozapine After 1 Failed Antipsychotic Drug Trial in First-Episode Psychosis: A Randomized Clinical Trial.",
-      "reported_at": "2026-06-04T23:06:24.176877"
-    },
-    "41634134": {
-      "title": "Translational reprogramming of dentate gyrus peptidergic circuitry gates antidepressant efficacy.",
-      "reported_at": "2026-06-04T23:06:24.176877"
-    },
-    "42217644": {
-      "title": "Pramipexole exposure and risk of incident gambling disorder in individuals with psychiatric disorders: A nationwide register-based cohort study.",
-      "reported_at": "2026-06-04T23:06:24.176877"
-    },
     "41690627": {
       "title": "Differential effects of individualized vs. fixed-frequency tACS on clinical and EEG outcomes in major depressive disorder.",
       "reported_at": "2026-06-05T23:02:34.736615"
@@ -1387,6 +1367,26 @@
     "43076866": {
       "title": "Expanding the Reach of Cognitive Behavioural Therapy for Insomnia: National Dissemination of Sleep Education to Provisional Psychologists.",
       "reported_at": "2026-12-01T10:20:11.091394"
+    },
+    "43112359": {
+      "title": "Modeling sodium transport in kidney tubuloids - A pilot computational study.",
+      "reported_at": "2026-12-02T17:11:43.496606"
+    },
+    "43112986": {
+      "title": "No Universal Winner in Model Selection: Regression versus Representational Similarity Analysis.",
+      "reported_at": "2026-12-02T17:11:43.496606"
+    },
+    "43085474": {
+      "title": "Unraveling the interplay between sensory information and semantic architecture in brain concept representation: the role of abstraction.",
+      "reported_at": "2026-12-02T17:11:43.496606"
+    },
+    "43113468": {
+      "title": "Characterizing higher-order representations through generative diffusion models explains human decoded neurofeedback performance.",
+      "reported_at": "2026-12-02T17:11:43.496606"
+    },
+    "42933903": {
+      "title": "One-Shot Learning of Paired Association Navigation with Biologically Plausible Schemas.",
+      "reported_at": "2026-12-02T17:11:43.496606"
     }
   }
 }

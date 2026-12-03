@@ -1,13 +1,5 @@
 {
   "reported_pmids": {
-    "41690627": {
-      "title": "Differential effects of individualized vs. fixed-frequency tACS on clinical and EEG outcomes in major depressive disorder.",
-      "reported_at": "2026-06-05T23:02:34.736615"
-    },
-    "42031084": {
-      "title": "Robust validation of neuroimaging and clinical models via the SAR method: A case study based on the ADNI dataset.",
-      "reported_at": "2026-06-05T23:02:34.736615"
-    },
     "41879751": {
       "title": "Methylphenidate Treatment and Risk of Psychotic Disorder.",
       "reported_at": "2026-06-06T23:00:57.333729"
@@ -1387,6 +1379,22 @@
     "42933903": {
       "title": "One-Shot Learning of Paired Association Navigation with Biologically Plausible Schemas.",
       "reported_at": "2026-12-02T17:11:43.496606"
+    },
+    "42547801": {
+      "title": "Next-generation precision medicine for mood disorders: reproducible blood biomarkers enable objective diagnostics, subtyping, and targeted therapeutics.",
+      "reported_at": "2026-12-03T21:17:32.465797"
+    },
+    "43123580": {
+      "title": "Mitochondrial Complex I in Schizophrenia.",
+      "reported_at": "2026-12-03T21:17:32.465797"
+    },
+    "41833746": {
+      "title": "CINP: A Causality-Informed Framework for Generalizable and Replicable Neuroimaging Prediction of Antipsychotic Response in Schizophrenia.",
+      "reported_at": "2026-12-03T21:17:32.465797"
+    },
+    "42538393": {
+      "title": "Association between maintenance doses of mood stabilizers and antipsychotics and risk of readmission in first-episode bipolar disorder.",
+      "reported_at": "2026-12-03T21:17:32.465797"
     }
   }
 }

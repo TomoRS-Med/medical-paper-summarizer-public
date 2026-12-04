@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "41879751": {
-      "title": "Methylphenidate Treatment and Risk of Psychotic Disorder.",
-      "reported_at": "2026-06-06T23:00:57.333729"
-    },
-    "41673465": {
-      "title": "Neonatal gut Bifidobacterium associates with indole-3-lactic acid levels in blood and risk of ADHD at age 10.",
-      "reported_at": "2026-06-06T23:00:57.333729"
-    },
-    "41634133": {
-      "title": "Powering the mind: deciphering the shared genetic architecture between mitochondrial DNA copy number and major psychiatric disorders.",
-      "reported_at": "2026-06-06T23:00:57.333729"
-    },
-    "41949840": {
-      "title": "Age at First Attention-Deficit/Hyperactivity Disorder Diagnosis and Educational Outcomes.",
-      "reported_at": "2026-06-06T23:00:57.333729"
-    },
-    "41653996": {
-      "title": "Relationship between regional homogeneity changes and cognitive dysfunction in patients with first-episode drug-naïve bipolar II disorder in the depressive phase.",
-      "reported_at": "2026-06-06T23:00:57.333729"
-    },
     "41811340": {
       "title": "Mental Disorders as Homeostatic Property Clusters: A Narrative Review.",
       "reported_at": "2026-06-08T23:10:22.799040"
@@ -1395,6 +1375,10 @@
     "42538393": {
       "title": "Association between maintenance doses of mood stabilizers and antipsychotics and risk of readmission in first-episode bipolar disorder.",
       "reported_at": "2026-12-03T21:17:32.465797"
+    },
+    "43126336": {
+      "title": "Altered Resting-State Activity and Functional Connectivity in the Inter-Effector Subregion of Primary Motor Cortex in Somatic Symptom Disorder.",
+      "reported_at": "2026-12-04T10:53:30.477700"
     }
   }
 }

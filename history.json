@@ -1,29 +1,5 @@
 {
   "reported_pmids": {
-    "41811340": {
-      "title": "Mental Disorders as Homeostatic Property Clusters: A Narrative Review.",
-      "reported_at": "2026-06-08T23:10:22.799040"
-    },
-    "42230964": {
-      "title": "Reduced BCL2 level in astrocytes contributes to blood-brain barrier disruption in the striatum of offspring exposed to maternal preeclampsia.",
-      "reported_at": "2026-06-08T23:10:22.799040"
-    },
-    "41921887": {
-      "title": "Immunogenetic Variants in Major Mental and Neurodevelopmental Disorders.",
-      "reported_at": "2026-06-08T23:10:22.799040"
-    },
-    "42250834": {
-      "title": "Neural Trajectories of Gaming Disorder Accounting for Psychopathology: Insights from the Longitudinal ABCD Study.",
-      "reported_at": "2026-06-08T23:10:22.799040"
-    },
-    "41651235": {
-      "title": "Transdiagnostic emotional profiles in at-risk Spanish adolescents: A latent profile analysis.",
-      "reported_at": "2026-06-08T23:10:22.799040"
-    },
-    "42241028": {
-      "title": "Lights On or Off? The Efficacy of Light Therapy as Add-On to Cognitive Behavioural Therapy for Insomnia-A Pilot Study.",
-      "reported_at": "2026-06-09T23:15:33.798019"
-    },
     "41793123": {
       "title": "A computational framework for epigenetic plasticity in memory.",
       "reported_at": "2026-06-10T23:23:06.750927"
@@ -1395,6 +1371,22 @@
     "42700591": {
       "title": "Circadian misalignment in healthy young adults influences the variability of inhibitory performance modeled by the horse race model.",
       "reported_at": "2026-12-05T03:16:41.821976"
+    },
+    "43111884": {
+      "title": "Hemizygous GSPT2 variants identified in individuals are associated with neurodevelopmental disorders.",
+      "reported_at": "2026-12-07T02:58:13.860742"
+    },
+    "43139234": {
+      "title": "Proportion and correlates of patients diagnosed with adjustment disorder who meet DSM-5 criteria for major depressive disorder in primary care: A cross-sectional study from Singapore.",
+      "reported_at": "2026-12-07T02:58:13.860742"
+    },
+    "42575193": {
+      "title": "Clinical characterization of mixed manic features in depressed adolescents without bipolar disorder.",
+      "reported_at": "2026-12-07T02:58:13.860742"
+    },
+    "42575194": {
+      "title": "Mechanisms of vulnerability in borderline personality psychopathology: The role of childhood maltreatment, social cognition, and emotion dysregulation.",
+      "reported_at": "2026-12-07T02:58:13.860742"
     }
   }
 }

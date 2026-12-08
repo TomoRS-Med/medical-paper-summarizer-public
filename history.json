@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "41793123": {
-      "title": "A computational framework for epigenetic plasticity in memory.",
-      "reported_at": "2026-06-10T23:23:06.750927"
-    },
-    "42268039": {
-      "title": "Whole-Night Gentle Rocking Improves Sleep in Poor Sleepers With Insomnia Complaints.",
-      "reported_at": "2026-06-10T23:23:06.750927"
-    },
-    "42242636": {
-      "title": "A Two-Level Hierarchy Underlies Auditory Novelty Processing in the Human Brain.",
-      "reported_at": "2026-06-10T23:23:06.750927"
-    },
-    "42236168": {
-      "title": "Mammalian Brains Seen through the Lens of Evolution.",
-      "reported_at": "2026-06-10T23:23:06.750927"
-    },
-    "42247462": {
-      "title": "A multiscale, Bayesian inference approach to augment mechanistic models of cell signaling with machine-learning predictions of binding affinity.",
-      "reported_at": "2026-06-10T23:23:06.750927"
-    },
     "42259486": {
       "title": "Neural correlates and candidate mechanisms of suicidal thoughts and behaviors in youth: A review of task-based fMRI studies.",
       "reported_at": "2026-06-12T23:13:06.726473"
@@ -1387,6 +1367,10 @@
     "42575194": {
       "title": "Mechanisms of vulnerability in borderline personality psychopathology: The role of childhood maltreatment, social cognition, and emotion dysregulation.",
       "reported_at": "2026-12-07T02:58:13.860742"
+    },
+    "43138869": {
+      "title": "Association of comorbid insomnia and obstructive sleep apnea with mortality and cardiovascular events: A nationwide cohort study with explainable machine learning.",
+      "reported_at": "2026-12-08T07:22:33.331348"
     }
   }
 }

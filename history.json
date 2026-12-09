@@ -1371,6 +1371,14 @@
     "43138869": {
       "title": "Association of comorbid insomnia and obstructive sleep apnea with mortality and cardiovascular events: A nationwide cohort study with explainable machine learning.",
       "reported_at": "2026-12-08T07:22:33.331348"
+    },
+    "43123922": {
+      "title": "A spatiotemporal electromechanical ventricular myocyte model to study excitation-contraction coupling and mechano-chemo transduction.",
+      "reported_at": "2026-12-09T06:19:05.694418"
+    },
+    "43131302": {
+      "title": "Systematic comparison of color representations between humans and deep neural networks: Towards predicting human color perception in a vast color space.",
+      "reported_at": "2026-12-09T06:19:05.694418"
     }
   }
 }

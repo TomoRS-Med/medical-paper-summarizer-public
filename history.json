@@ -1,17 +1,5 @@
 {
   "reported_pmids": {
-    "42272362": {
-      "title": "Unravelling sex differences in the genetic architecture of anxiety.",
-      "reported_at": "2026-06-13T22:59:52.790153"
-    },
-    "42285531": {
-      "title": "Putamen function and MAOA genotype define genetic and neural subtypes of hyperactivity-impulsivity in ADHD.",
-      "reported_at": "2026-06-13T22:59:52.790153"
-    },
-    "42268594": {
-      "title": "Changes in Genetic Contributions to ASD and ADHD by Year of Diagnosis.",
-      "reported_at": "2026-06-13T22:59:52.790153"
-    },
     "42261225": {
       "title": "Methodological guidance on clinical prediction models in mental health research.",
       "reported_at": "2026-06-15T23:31:33.454153"
@@ -1367,6 +1355,14 @@
     "43155467": {
       "title": "Overview on Psychedelics: Efficacy and Underlying Mechanisms.",
       "reported_at": "2026-12-10T10:06:19.632251"
+    },
+    "43161449": {
+      "title": "The input-output connectivity of the cortico-thalamic-basal ganglia network and its molecular underpinnings.",
+      "reported_at": "2026-12-11T11:19:40.810374"
+    },
+    "43143231": {
+      "title": "Separation of BOLD and non-BOLD components in multi-echo fMRI: Evaluating new metrics for improved component classification.",
+      "reported_at": "2026-12-11T11:19:40.810374"
     }
   }
 }

@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42261225": {
-      "title": "Methodological guidance on clinical prediction models in mental health research.",
-      "reported_at": "2026-06-15T23:31:33.454153"
-    },
-    "42264309": {
-      "title": "Allostatic load as a moderating factor between child maltreatment exposure and mental health challenges in children and adolescents: a study based on the EPI_Young_Stress Project.",
-      "reported_at": "2026-06-15T23:31:33.454153"
-    },
-    "41713602": {
-      "title": "Genetic predisposition to inflammation and psychopathology: A transdiagnostic network analysis.",
-      "reported_at": "2026-06-15T23:31:33.454153"
-    },
-    "41554489": {
-      "title": "National and regional trends of mental health disorders among older adults treated in the U.S. state mental health system.",
-      "reported_at": "2026-06-15T23:31:33.454153"
-    },
-    "41713609": {
-      "title": "Transdiagnostic psychopathology among individuals with co-occurring problematic pornography use and alcohol use problems.",
-      "reported_at": "2026-06-15T23:31:33.454153"
-    },
     "42296964": {
       "title": "Real-time reinforcement for human-machine interface control.",
       "reported_at": "2026-06-17T23:19:57.691598"
@@ -1379,6 +1359,10 @@
     "43148808": {
       "title": "Cross-disorder convergence of cortical thickness alterations across neuropsychiatric conditions.",
       "reported_at": "2026-12-12T11:39:44.439369"
+    },
+    "43154841": {
+      "title": "A shared ensemble in the prelimbic cortex links impulsivity and anxiety-like behavior.",
+      "reported_at": "2026-12-14T09:47:42.196369"
     }
   }
 }

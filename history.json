@@ -1,17 +1,5 @@
 {
   "reported_pmids": {
-    "41692058": {
-      "title": "The role of treatment expectancy in lifestyle interventions for depression.",
-      "reported_at": "2026-06-18T23:41:50.975019"
-    },
-    "42307260": {
-      "title": "Real-world effectiveness of antipsychotic treatment of functional outcomes over 10 years: A national cohort of patients in Denmark with schizophrenia.",
-      "reported_at": "2026-06-18T23:41:50.975019"
-    },
-    "41730351": {
-      "title": "The antidepressant effectiveness of transcranial magnetic stimulation is not impacted by comorbid neurotic, stress-related or somatoform disorders.",
-      "reported_at": "2026-06-18T23:41:50.975019"
-    },
     "41887212": {
       "title": "Clinical connectomics: Mapping structural brain networks in disease.",
       "reported_at": "2026-06-19T22:50:43.867995"
@@ -1355,6 +1343,10 @@
     "43166228": {
       "title": "Stepped-care eHealth CBT-I for schoolteachers with sleep disturbance and psychological distress: A randomized controlled trial.",
       "reported_at": "2026-12-15T15:54:54.819803"
+    },
+    "43160183": {
+      "title": "Inside-out intelligence: Nested brain computation and the next generation of AI.",
+      "reported_at": "2026-12-16T09:41:00.376391"
     }
   }
 }

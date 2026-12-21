@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42310193": {
-      "title": "Opposing sensitive period effects of early and late childhood maltreatment on corticolimbic responses in fear conditioning.",
-      "reported_at": "2026-06-22T23:16:47.598490"
-    },
-    "42128660": {
-      "title": "A Novel Cooperative Behavior Assay in Rats Reveals Distinct Social Coordination Strategies of Increasing Complexity and Social Reciprocity Deficits in a Model of Fragile X Syndrome.",
-      "reported_at": "2026-06-22T23:16:47.598490"
-    },
-    "42297150": {
-      "title": "Parental traumatic brain injuries and their association with major depressive disorder in offspring: A study based on national registers in Finland.",
-      "reported_at": "2026-06-22T23:16:47.598490"
-    },
-    "41698621": {
-      "title": "Real-time emotional responses to trigger sounds in misophonia: An ecological momentary assessment study.",
-      "reported_at": "2026-06-22T23:16:47.598490"
-    },
-    "42303834": {
-      "title": "The association between slow wave activity and memory improvement following cognitive-behavioral therapy for insomnia in older adults: A secondary analysis of a randomized clinical trial​.",
-      "reported_at": "2026-06-23T23:03:38.633201"
-    },
     "42331757": {
       "title": "A Systematic Review and Meta-Analysis of Biological Sex Differences in Sleep Spindles and Slow Wave Activity in Adults With and Without Insomnia.",
       "reported_at": "2026-06-24T23:01:28.077312"
@@ -1335,6 +1315,26 @@
     "43192619": {
       "title": "Task-modulated connectivity of inhibitory-control circuits in children with ADHD.",
       "reported_at": "2026-12-19T00:59:17.764653"
+    },
+    "43187704": {
+      "title": "O-GlcNAcylation at CDKL5 S476 promotes dendritic spine maturation via a phase-separated network.",
+      "reported_at": "2026-12-21T00:53:04.709072"
+    },
+    "43211704": {
+      "title": "Behavioral and neural responses to unexpected changes in inspiratory load.",
+      "reported_at": "2026-12-21T00:53:04.709072"
+    },
+    "43211845": {
+      "title": "Proteome-wide genetic analysis identifies ATF6B as a mediator of IL-6 inhibition on neuroticism.",
+      "reported_at": "2026-12-21T00:53:04.709072"
+    },
+    "43182224": {
+      "title": "Fertility and reproductive outcomes among women with psychiatric disorders: A population-based cohort study in Taiwan.",
+      "reported_at": "2026-12-21T00:53:04.709072"
+    },
+    "43186824": {
+      "title": "Beyond trauma exposure: PTSD as a unique predictor of adverse birth and perinatal mental health outcomes.",
+      "reported_at": "2026-12-21T00:53:04.709072"
     }
   }
 }

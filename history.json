@@ -1,13 +1,5 @@
 {
   "reported_pmids": {
-    "42331757": {
-      "title": "A Systematic Review and Meta-Analysis of Biological Sex Differences in Sleep Spindles and Slow Wave Activity in Adults With and Without Insomnia.",
-      "reported_at": "2026-06-24T23:01:28.077312"
-    },
-    "42330057": {
-      "title": "pyhgf: A neural network library for predictive coding.",
-      "reported_at": "2026-06-24T23:01:28.077312"
-    },
     "42336305": {
       "title": "Brain response to awe experiences in virtual reality: an integrated linear and nonlinear EEG analysis.",
       "reported_at": "2026-06-26T23:01:29.900728"
@@ -1335,6 +1327,10 @@
     "43186824": {
       "title": "Beyond trauma exposure: PTSD as a unique predictor of adverse birth and perinatal mental health outcomes.",
       "reported_at": "2026-12-21T00:53:04.709072"
+    },
+    "43194748": {
+      "title": "Alcohol Use and Digital Cognitive Behavioural Therapy for Insomnia: Moderation and Mediation Analyses of a Large-Scale Randomised Controlled Trial.",
+      "reported_at": "2026-12-22T02:58:32.100886"
     }
   }
 }

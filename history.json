@@ -1,21 +1,5 @@
 {
   "reported_pmids": {
-    "42336305": {
-      "title": "Brain response to awe experiences in virtual reality: an integrated linear and nonlinear EEG analysis.",
-      "reported_at": "2026-06-26T23:01:29.900728"
-    },
-    "42320608": {
-      "title": "Dynamic memory-enhanced recurrent neural networks with temporal attention for robust long-range connectivity inference.",
-      "reported_at": "2026-06-26T23:01:29.900728"
-    },
-    "42336326": {
-      "title": "Clinical and genetic association of comorbid provisional PMDD and ADHD in female patients with bipolar disorder.",
-      "reported_at": "2026-06-27T22:59:13.414888"
-    },
-    "42336327": {
-      "title": "Altered perivascular water diffusivity links childhood trauma and major depressive disorder: A multimodal integration of cognition, neuroimaging, and transcriptomics.",
-      "reported_at": "2026-06-27T22:59:13.414888"
-    },
     "42332026": {
       "title": "Deep brain stimulation of the nucleus accumbens for severe self-injurious behaviour in children: long-term outcomes from a first-in-human pilot trial.",
       "reported_at": "2026-06-29T22:52:02.937231"
@@ -1343,6 +1327,10 @@
     "43197755": {
       "title": "Impacts of heminode disruption on auditory processing of noisy sound stimuli.",
       "reported_at": "2026-12-23T01:55:55.142103"
+    },
+    "43234080": {
+      "title": "Neural Correlates of Social Interaction in Gaming Disorder and Methamphetamine Use Disorder: An fNIRS Hyperscanning Study.",
+      "reported_at": "2026-12-25T02:03:06.696116"
     }
   }
 }

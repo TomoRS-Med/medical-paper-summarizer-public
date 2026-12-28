@@ -1,21 +1,5 @@
 {
   "reported_pmids": {
-    "42332026": {
-      "title": "Deep brain stimulation of the nucleus accumbens for severe self-injurious behaviour in children: long-term outcomes from a first-in-human pilot trial.",
-      "reported_at": "2026-06-29T22:52:02.937231"
-    },
-    "42337417": {
-      "title": "Association of Fetal Gene Regulatory Gene Deletions With Poor Cognition in Schizophrenia and Community-Based Samples.",
-      "reported_at": "2026-06-29T22:52:02.937231"
-    },
-    "42360281": {
-      "title": "RBMX functional retrocopy safeguards brain development in a species-dependent context.",
-      "reported_at": "2026-06-29T22:52:02.937231"
-    },
-    "42342446": {
-      "title": "Evolving Roles of Primary Cilia in CNS Development and Neural Circuit Function: From Human Disease to Molecular Underpinnings.",
-      "reported_at": "2026-06-29T22:52:02.937231"
-    },
     "42361793": {
       "title": "Composing trajectories for rapid inference of navigational goals.",
       "reported_at": "2026-07-01T23:09:18.855175"
@@ -1335,6 +1319,14 @@
     "43219825": {
       "title": "Attention-deficit/hyperactivity disorder symptom assessment: excessive symptom report, symptom inconsistency, and informant discrepancy.",
       "reported_at": "2026-12-26T01:58:39.648881"
+    },
+    "43242288": {
+      "title": "Cumulative neuropsychiatric disorders in HIV: a case-control study.",
+      "reported_at": "2026-12-28T01:53:57.418511"
+    },
+    "43223492": {
+      "title": "Bidirectional associations between perceived social support and stressor reactivity derived from depression and anxiety in youth.",
+      "reported_at": "2026-12-28T01:53:57.418511"
     }
   }
 }

@@ -1,9 +1,5 @@
 {
   "reported_pmids": {
-    "41760918": {
-      "title": "Functional brain abnormalities of cognitive impairments in schizophrenia indicating higher integration of working memory than other domains.",
-      "reported_at": "2026-07-03T22:57:15.271183"
-    },
     "41703267": {
       "title": "Distinct neurobiological alterations during hedonic experience of rewards in attention deficit hyperactivity disorder and autism spectrum disorder: Multimodal evidence from neuroimaging meta-analyses.",
       "reported_at": "2026-07-04T22:54:28.715130"
@@ -1307,6 +1303,10 @@
     "43253328": {
       "title": "Retinotopic scaffolding of high-level vision.",
       "reported_at": "2026-12-30T02:22:06.907701"
+    },
+    "43250914": {
+      "title": "Enhancing antidepressant efficacy: A systematic review and meta-analysis of probiotics as adjunctive therapy for depressive symptoms.",
+      "reported_at": "2026-12-31T02:05:12.641373"
     }
   }
 }

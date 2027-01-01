@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "41703267": {
-      "title": "Distinct neurobiological alterations during hedonic experience of rewards in attention deficit hyperactivity disorder and autism spectrum disorder: Multimodal evidence from neuroimaging meta-analyses.",
-      "reported_at": "2026-07-04T22:54:28.715130"
-    },
-    "42398159": {
-      "title": "Clinical and sleep profile of children with specific learning disorders, attention deficit hyperactivity disorder, or both: a retrospective multicenter study.",
-      "reported_at": "2026-07-04T22:54:28.715130"
-    },
-    "42386108": {
-      "title": "Lifespan trajectories of the brain's functional complexity characterized by multiscale sample entropy.",
-      "reported_at": "2026-07-04T22:54:28.715130"
-    },
-    "41792457": {
-      "title": "Transcriptome-informed brain cartography of polygenic risk and association with brain structure in major psychiatric disorders.",
-      "reported_at": "2026-07-04T22:54:28.715130"
-    },
-    "41731001": {
-      "title": "Trends and patterns of medical stimulant use by US adults.",
-      "reported_at": "2026-07-04T22:54:28.715130"
-    },
     "42374129": {
       "title": "Genome-wide genetic overlap between fear-based disorders and generalised anxiety disorder.",
       "reported_at": "2026-07-06T23:03:43.247505"
@@ -1307,6 +1287,18 @@
     "43250914": {
       "title": "Enhancing antidepressant efficacy: A systematic review and meta-analysis of probiotics as adjunctive therapy for depressive symptoms.",
       "reported_at": "2026-12-31T02:05:12.641373"
+    },
+    "43241907": {
+      "title": "Sodium MRI in central nervous system disorders: a scoping review and evidence map.",
+      "reported_at": "2027-01-01T02:21:41.521380"
+    },
+    "43258700": {
+      "title": "Multivariate associations of subjective and objective cognition with functional connectivity in major depressive disorder.",
+      "reported_at": "2027-01-01T02:21:41.521380"
+    },
+    "42976757": {
+      "title": "Psychomotor vigilance is multidimensional: evidence from index network analysis, parameter review, and neuroimaging.",
+      "reported_at": "2027-01-01T02:21:41.521380"
     }
   }
 }
